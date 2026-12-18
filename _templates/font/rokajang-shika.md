@@ -22,7 +22,7 @@ container: 2col
 {% textbox 2 %}
 <span style="font-family: 'AH Rokajang Shika'">This was my first attempt at making a non-pixelated script since AH Ahexlus so long ago. Funnily enough, that one was named after the alpha version of Rokadong, while this one is named after the modern version. It's based on [Truth and Ideals](/font/truth-ideals), essentially "depixelating" the glyphs into more curvy shapes.</span>
 
-<span style="font-family: 'AH Rokajang Shika'">It supports several Astaryuu scripts. Currently, Lunarian and Kardon Interastral are not fully supported and not supported respectively. However, Rokadong and Liðakuin are both supported.</span>
+<span style="font-family: 'AH Rokajang Shika'">It supports several Astaryuu scripts. Specifically, Lunarian, Rokadong, Liðakuin, and Haltzeonian should all be properly supported.</span>
 {% endtextbox %}{% textbox %}
 ## <span style="font-family: 'AH Rokajang Shika'">Example texts in various scripts</span>
 ### <span style="font-family: 'AH Rokajang Shika'">Latin</span>
@@ -33,11 +33,12 @@ container: 2col
 
 {% endtextbox %}{% textbox %}
 ## Download and history
-**[Download this font](https://hoard.astaryuu.cc/astaryuu/fonts/AHRokajangShika.ttf)** - version 0.80
+**[Download this font](https://hoard.astaryuu.cc/astaryuu/fonts/AHRokajangShika.ttf)** - version 2.30
 
-The download is current as of 18 Jun 2026. History below:
+The download is current as of 18 December 2026. History below:
 - December 25, 2025 - AH Rokajang Shika's latest version at the time this page was first created was finished.
 - June 18, 2026 - AH Rokajang Shika was formally released, alongside [Kardon Standard](/font/kardon-standard).
 - November 10, 2026 - Fixed some letterforms (mostly Lunarian) and added some missing IPA letters.
+- December 18, 2026 - Added Kardonian characters.
 
 {% endtextbox %}
