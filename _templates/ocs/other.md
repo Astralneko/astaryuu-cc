@@ -71,9 +71,9 @@ A town of generic early-game RPG enemies, I guess? Never really built this up ei
 {% oc-link-div "Bianca" "/assets/icons/bianca.png" "ocs/other/bianca" "snowflake" "broom" "right" %}
 {% oc-link-div "Calabaza" "/assets/icons/calabaza.png" "ocs/other/calabaza" "snowflake" "broom" "left" %}
 {% oc-link-div "Cheese" "/assets/icons/cheese.png" "ocs/other/cheese" "burger-cheese" "mound" "right" %}
-{% oc-link-div "Filia" "/assets/icons/azulinn.png" "ocs/other/azulinn" "glass-water" "cat" "left" %}
-{% oc-link-div "Fossil" "/assets/icons/bianca.png" "ocs/other/bianca" "skull" "mound" "right" %}
-{% oc-link-div "Fresa" "/assets/icons/calabaza.png" "ocs/other/calabaza" "strawberry" "cat" "left" %}
+{% oc-link-div "Filia" "/assets/icons/filia.png" "ocs/other/filia" "glass-water" "cat" "left" %}
+{% oc-link-div "Fossil" "/assets/icons/fossil.png" "ocs/other/fossil" "skull" "mound" "right" %}
+{% oc-link-div "Fresa" "/assets/icons/fresa.png" "ocs/other/fresa" "strawberry" "cat" "left" %}
 {% oc-link-div "Honey" "/assets/icons/honey.png" "ocs/other/honey" "apple-whole" "cat" "right" %}
 {% oc-link-div "Inky" "/assets/icons/inky.png" "ocs/other/inky" "feather-pointed" "cauldron" "left" %}
 {% oc-link-div "Leaf" "/assets/icons/leaf.png" "ocs/other/leaf" "leaf" "broom" "right" %}
