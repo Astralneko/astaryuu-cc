@@ -33,12 +33,14 @@ container: 2col
 
 {% endtextbox %}{% textbox %}
 ## Download and history
-**[Download this font](https://hoard.astaryuu.cc/astaryuu/fonts/AHRokajangShika.ttf)** - version 2.30
+**[Download this font](https://hoard.astaryuu.cc/astaryuu/fonts/AHRokajangShika.ttf)** - version 2.31
 
 The download is current as of 18 December 2026. History below:
-- December 25, 2025 - AH Rokajang Shika's latest version at the time this page was first created was finished.
-- June 18, 2026 - AH Rokajang Shika was formally released, alongside [Kardon Standard](/font/kardon-standard).
-- November 10, 2026 - Fixed some letterforms (mostly Lunarian) and added some missing IPA letters.
-- December 18, 2026 - Added Kardonian characters.
+- Sometime in 2024 (v1.00): AH Rokajang Shika is started by way of altering [Truth and Ideals](/font/truth-ideals) to be non-pixelated.
+- December 25, 2025 (v2.00) - AH Rokajang Shika's latest version at the time this page was first created was finished. Most likely, it added the Lunarian glyphs.
+- June 18, 2026 (v2.10) - AH Rokajang Shika was formally released, alongside [Kardon Standard](/font/kardon-standard).
+- November 10, 2026 (v2.00) - Fixed some letterforms (mostly Lunarian) and added some missing IPA letters.
+- December 18, 2026 (v2.30) - Added Kardonian characters.
+- December 20, 2026 (v2.31) - Added Kardonian characters.
 
 {% endtextbox %}
